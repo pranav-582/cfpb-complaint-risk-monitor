@@ -116,27 +116,3 @@ data/ai/                         Sample, AI tags (tags.jsonl) and review sheet
 powerbi/CFPB Complaint Risk Monitor.pbip   ← open this in Power BI Desktop
 docs/screenshots/                Page screenshots
 ```
-
-## How to rebuild from scratch
-
-```powershell
-python -m venv .venv
-.venv\Scripts\python -m pip install -r requirements.txt
-curl.exe -o data\raw\complaints.csv.zip https://files.consumerfinance.gov/ccdb/complaints.csv.zip
-.venv\Scripts\python scripts\01_build_db.py
-.venv\Scripts\python scripts\02_export_model.py
-.venv\Scripts\python scripts\07_export_ai.py
-.venv\Scripts\python scripts\03_build_pbip.py
-```
-
-The AI tags are committed in `data/ai/tags.jsonl`, so you don't need an API key to rebuild. To re-tag from scratch, download the [July 2026 narratives archive](https://files.consumerfinance.gov/f/documents/CCDB_Export_20_July_2026.zip) into `data\raw\narratives\`, set a free Groq key (`setx GROQ_API_KEY "..."`), then run `04_sample_narratives.py` and `05_tag_themes.py` before `07_export_ai.py`.
-
-Then open `powerbi\CFPB Complaint Risk Monitor.pbip` and click **Refresh**. If the project folder has moved, update the `DataFolder` parameter (Transform data → Manage parameters) to point at `data\model\`.
-
-## Next steps
-
-- **Scale the AI tagging** from 500 to all archived narratives, and track theme trends over time
-- **Normalize by portfolio size:** complaints per $1B of card receivables, using issuers' public filings
-- **Alerting:** flag any sub-issue whose month-on-month growth exceeds a set threshold
-
-*Source: [CFPB Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/). Complaints are not verified by the CFPB, and the database is not a statistical sample.*
