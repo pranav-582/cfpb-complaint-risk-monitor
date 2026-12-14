@@ -618,7 +618,9 @@ def ai_page():
                  "Values": [MA("AI Tagged Complaints", "Complaints")]},
           title="Where AI themes hide inside CFPB categories (darker = more complaints)",
           objects={"values": heatmap_rule(tagged),
-                   "columnHeaders": [{"properties": props(wordWrap=True, fontSize=8)}],
+                   "columnHeaders": [{"properties": props(wordWrap=True, fontSize=8, autoSizeColumnWidth=False)}],
+                   "columnWidth": [{"properties": props(value=74),
+                                    "selector": {"metadata": f"{AI}.AI Tagged Complaints"}}],
                    "rowHeaders": [{"properties": props(fontSize=8)}],
                    "subTotals": [{"properties": props(rowSubtotals=False, columnSubtotals=False)}]})
     p.add("examples", "tableEx", 20, 510, 1240, 200,

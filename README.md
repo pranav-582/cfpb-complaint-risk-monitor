@@ -28,6 +28,7 @@ It answers the questions a risk or compliance reporting team asks every month:
 ![Trends & emerging risks](docs/screenshots/2_trends_emerging_risks.jpg)
 ![Root cause analysis](docs/screenshots/3_root_cause.jpg)
 ![Peer benchmark](docs/screenshots/4_peer_benchmark.jpg)
+![AI theme analysis](docs/screenshots/5_ai_themes.jpg)
 
 ---
 
