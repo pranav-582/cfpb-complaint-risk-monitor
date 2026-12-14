@@ -1,0 +1,240 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "table_kri",
+  "position": {
+    "x": 20,
+    "y": 134,
+    "z": 4000,
+    "width": 1240,
+    "height": 352,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_issuer"
+                    }
+                  },
+                  "Property": "issuer"
+                }
+              },
+              "queryRef": "dim_issuer.issuer",
+              "nativeQueryRef": "Issuer",
+              "displayName": "Issuer"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_issuer"
+                    }
+                  },
+                  "Property": "issuer_type"
+                }
+              },
+              "queryRef": "dim_issuer.issuer_type",
+              "nativeQueryRef": "Type",
+              "displayName": "Type"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_complaints"
+                    }
+                  },
+                  "Property": "Complaints"
+                }
+              },
+              "queryRef": "fact_complaints.Complaints",
+              "nativeQueryRef": "Complaints"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_complaints"
+                    }
+                  },
+                  "Property": "Share of Peer Complaints %"
+                }
+              },
+              "queryRef": "fact_complaints.Share of Peer Complaints %",
+              "nativeQueryRef": "Share of peer complaints",
+              "displayName": "Share of peer complaints"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_complaints"
+                    }
+                  },
+                  "Property": "L12M YoY %"
+                }
+              },
+              "queryRef": "fact_complaints.L12M YoY %",
+              "nativeQueryRef": "Last 12M vs prior",
+              "displayName": "Last 12M vs prior"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_complaints"
+                    }
+                  },
+                  "Property": "Timely Response %"
+                }
+              },
+              "queryRef": "fact_complaints.Timely Response %",
+              "nativeQueryRef": "On time",
+              "displayName": "On time"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_complaints"
+                    }
+                  },
+                  "Property": "Relief Rate %"
+                }
+              },
+              "queryRef": "fact_complaints.Relief Rate %",
+              "nativeQueryRef": "Relief rate",
+              "displayName": "Relief rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_complaints"
+                    }
+                  },
+                  "Property": "Relief Gap vs Peers"
+                }
+              },
+              "queryRef": "fact_complaints.Relief Gap vs Peers",
+              "nativeQueryRef": "Relief vs peer avg",
+              "displayName": "Relief vs peer avg"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_complaints"
+                    }
+                  },
+                  "Property": "Monetary Relief Rate %"
+                }
+              },
+              "queryRef": "fact_complaints.Monetary Relief Rate %",
+              "nativeQueryRef": "Monetary relief",
+              "displayName": "Monetary relief"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_complaints"
+                    }
+                  },
+                  "Property": "Vulnerable Customer %"
+                }
+              },
+              "queryRef": "fact_complaints.Vulnerable Customer %",
+              "nativeQueryRef": "Vulnerable customers",
+              "displayName": "Vulnerable customers"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_complaints"
+                  }
+                },
+                "Property": "Complaints"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Key risk indicators by issuer'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,500 @@
+{"complaint_id": 24119772, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23998275, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24188842, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23762156, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23898424, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23801074, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23851236, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23979764, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23755213, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23801571, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24133949, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23764498, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23744257, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23933900, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24739411, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23913105, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23896200, "theme_code": "T12", "theme": "Other or unclear", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23805914, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23980174, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23900395, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23986862, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23940115, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24632829, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23971676, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23916242, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23878441, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23873855, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23883144, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24694108, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24270560, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24266590, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24157601, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24671665, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23884810, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23800499, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24205454, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23784875, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23971778, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24204852, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24233587, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24189031, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23791478, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24400473, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24234047, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24121678, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24493382, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24118844, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24122175, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24481702, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24360872, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24243400, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24217390, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23919189, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24405478, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23912678, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23989680, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24136826, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23817095, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24736069, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24601945, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23918624, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23974524, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24191609, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23977593, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23918628, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23884383, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24248327, "theme_code": "T12", "theme": "Other or unclear", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24675816, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23814110, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24000084, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23846497, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24122594, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24202904, "theme_code": "T12", "theme": "Other or unclear", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24003003, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24180488, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24677235, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24118142, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24198086, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24151945, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23812428, "theme_code": "T12", "theme": "Other or unclear", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24030832, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24206249, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23980513, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23774720, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23909611, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24639310, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23779180, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24533893, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23842106, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24220687, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23906601, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24145805, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24192799, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24013764, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24142383, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24116051, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23945420, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23899067, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24114312, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24392825, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23851291, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24286428, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24134065, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23779510, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24140498, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24196219, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24209216, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24246675, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24244201, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24219903, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24219408, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24699661, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23849692, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24272518, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23779892, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24020200, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24696403, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23900786, "theme_code": "T04", "theme": "Rewards, points or cashback problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24406784, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24119975, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23850505, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23884133, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23788396, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24237970, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23997990, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23922749, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23997317, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23819065, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23781677, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23884266, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23825182, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23847413, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24514949, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23744135, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23914116, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24615390, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24237284, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24252504, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23999417, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23954196, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23930560, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23799777, "theme_code": "T12", "theme": "Other or unclear", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23990407, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23996868, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23881543, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23818198, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23833886, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23890638, "theme_code": "T12", "theme": "Other or unclear", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24157831, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23986007, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24361482, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23793370, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24147799, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24124622, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23814950, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23919371, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24265406, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23985883, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23749567, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24454358, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23781220, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24241884, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24695139, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23752352, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24537090, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24157358, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24028661, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24151289, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23801957, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23885537, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23886729, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24000015, "theme_code": "T04", "theme": "Rewards, points or cashback problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24151472, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24150684, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23800479, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23744519, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23981102, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24229613, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23965953, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24703359, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24235575, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23952561, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24407580, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24165038, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24013103, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24165634, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24729207, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24163915, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23776344, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24116465, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24157246, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23999340, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23829743, "theme_code": "T04", "theme": "Rewards, points or cashback problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24153807, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24266570, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23978453, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23986591, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24121936, "theme_code": "T12", "theme": "Other or unclear", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23874115, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24357199, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23924948, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24631342, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24025154, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24116185, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23895698, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23994435, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24246219, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23886335, "theme_code": "T12", "theme": "Other or unclear", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24362861, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24473358, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24287391, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24232620, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23754357, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23878743, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23821334, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23968458, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24134002, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23943980, "theme_code": "T12", "theme": "Other or unclear", "confidence": "low", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23846775, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24162851, "theme_code": "T04", "theme": "Rewards, points or cashback problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24182905, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23811149, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23794286, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23977191, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23825470, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24251267, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24532109, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24391014, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23921989, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24210341, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23884790, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23840191, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23982491, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24016458, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24273288, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24030499, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23888024, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23925591, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23909292, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23953644, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23943163, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24402173, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24229916, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24706034, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24364727, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24175581, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23959211, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23998509, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23816712, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24198328, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23996898, "theme_code": "T12", "theme": "Other or unclear", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24199649, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23906044, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23807109, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23886127, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24623575, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23786227, "theme_code": "T04", "theme": "Rewards, points or cashback problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24020145, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24032545, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23935838, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24021417, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24404303, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24670380, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23995706, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24206546, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24145495, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23930357, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23806525, "theme_code": "T12", "theme": "Other or unclear", "confidence": "low", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23811932, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23967428, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24125400, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23897774, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24690277, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23801963, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23885754, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24148543, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23748820, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24152648, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23888933, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23995544, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23825190, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24146626, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23986724, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24433148, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24119251, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23923070, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24113782, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24619778, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23913149, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23909610, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23795044, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23907752, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23758974, "theme_code": "T04", "theme": "Rewards, points or cashback problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24490106, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23875386, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24475026, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23912870, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24244918, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23952225, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23890107, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24390096, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24390936, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24289349, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23899270, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24186529, "theme_code": "T04", "theme": "Rewards, points or cashback problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24182832, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24121886, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23942725, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24147785, "theme_code": "T04", "theme": "Rewards, points or cashback problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23751168, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23967909, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24172192, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23953628, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23759265, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23787467, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23885712, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23846729, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24641208, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23793462, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24021802, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23948807, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24024529, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23992002, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23956978, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24172942, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24131069, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24397585, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23958904, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23900506, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23841131, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24029710, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24234668, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24265137, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24119427, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23980081, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23891713, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24640769, "theme_code": "T12", "theme": "Other or unclear", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23903652, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24200817, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24200625, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23913593, "theme_code": "T04", "theme": "Rewards, points or cashback problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24116709, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24176127, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23906053, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24699726, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24640575, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23758110, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23876670, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24281132, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23936476, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23874499, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24397105, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23984046, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24524859, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23950510, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24684596, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23906857, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23948460, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24113648, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23883949, "theme_code": "T12", "theme": "Other or unclear", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24121057, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24479087, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24171100, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24173351, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24022586, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23782897, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23844870, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23905171, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24369220, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24117093, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24728570, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24181729, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24487286, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23991413, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24287792, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24475638, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23884603, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23953149, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24467586, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23807688, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23978330, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24292669, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23989038, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24122217, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24278006, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24181428, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24401680, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23950829, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24191419, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24023144, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24133013, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23815933, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24194401, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24742630, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24117009, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24142522, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23906572, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23759264, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24238644, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24203295, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23921507, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23837119, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23967417, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23917863, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23809306, "theme_code": "T12", "theme": "Other or unclear", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24490119, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23903829, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23906416, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23816822, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24618194, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24028220, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23970945, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23825130, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24023133, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24483953, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23754309, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23897042, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23744374, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24283685, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23941637, "theme_code": "T04", "theme": "Rewards, points or cashback problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23903357, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24231586, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24271773, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24214062, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23807986, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23999747, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23977567, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24294888, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24530455, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23967280, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24001216, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23979961, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23938324, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23882545, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24399775, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24233107, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23962953, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24282874, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24160882, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24659233, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24675947, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24136248, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23983405, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24121432, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24631015, "theme_code": "T12", "theme": "Other or unclear", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24375995, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23918165, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24438877, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24278834, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24126455, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23795871, "theme_code": "T10", "theme": "Application denied, identity verification or new account problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23763937, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24429655, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23840017, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23903732, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24229540, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24163558, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24151817, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24440413, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23887506, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23877802, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24205994, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24642484, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24532278, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23878453, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24182654, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23873862, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24155889, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24122596, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23850789, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24486118, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24245154, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23884749, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24292142, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24733374, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23751622, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24132179, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23884003, "theme_code": "T12", "theme": "Other or unclear", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24271317, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23818824, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23776332, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23751091, "theme_code": "T03", "theme": "Fraud or unauthorized charge claim denied", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23750786, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24396445, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23794833, "theme_code": "T06", "theme": "Unexpected fees or interest charges", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23884600, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24200796, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "medium", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24602275, "theme_code": "T07", "theme": "Account closed, frozen or credit limit cut without warning", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23873757, "theme_code": "T04", "theme": "Rewards, points or cashback problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23907597, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24457661, "theme_code": "T12", "theme": "Other or unclear", "confidence": "low", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24623454, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24699289, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24123536, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23756216, "theme_code": "T05", "theme": "Promotional offer, rate or advertised terms not honoured", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23831321, "theme_code": "T01", "theme": "Dispute closed or reversed without a clear explanation", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24021758, "theme_code": "T11", "theme": "Poor customer service: cannot reach a person, transferred, rude or misinformed", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23897286, "theme_code": "T09", "theme": "Issuer reported wrong information to credit bureaus", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 24119005, "theme_code": "T02", "theme": "Dispute or investigation slow, ignored or still unresolved", "confidence": "high", "model": "openai/gpt-oss-120b"}
+{"complaint_id": 23948130, "theme_code": "T08", "theme": "Payment processing, autopay or payment posting problem", "confidence": "high", "model": "openai/gpt-oss-120b"}

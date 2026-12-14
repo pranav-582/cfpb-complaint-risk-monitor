@@ -1,0 +1,55 @@
+table dim_date
+	dataCategory: Time
+	lineageTag: 2fb1328c-044a-5ea8-9ab7-a3bd14e1ef1b
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		lineageTag: 2d76e999-5440-5642-8bc5-9fa08d7f6dd5
+		isNameInferred
+		sourceColumn: [Date]
+
+	column Year
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		lineageTag: 22581245-2135-5d6c-b97a-c55e25ab665c
+		isNameInferred
+		sourceColumn: [Year]
+
+	column 'Month Start'
+		dataType: dateTime
+		formatString: mmm yyyy
+		summarizeBy: none
+		lineageTag: 69510deb-79e9-5d73-bb73-f748b207c616
+		isNameInferred
+		sourceColumn: [Month Start]
+
+	column Month
+		dataType: string
+		summarizeBy: none
+		sortByColumn: 'Month Start'
+		lineageTag: 85a9223d-76f5-5b4d-b9dd-db74a2125c62
+		isNameInferred
+		sourceColumn: [Month]
+
+	column Quarter
+		dataType: string
+		summarizeBy: none
+		lineageTag: 486cb5e9-52a7-5498-8702-5d4693118471
+		isNameInferred
+		sourceColumn: [Quarter]
+
+	partition dim_date = calculated
+		mode: import
+		source = ```
+			ADDCOLUMNS (
+			    CALENDAR ( DATE ( YEAR ( MIN ( fact_complaints[date_received] ) ), 1, 1 ), EOMONTH ( MAX ( fact_complaints[date_received] ), 0 ) ),
+			    "Year", YEAR ( [Date] ),
+			    "Month Start", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+			    "Month", FORMAT ( [Date], "mmm yyyy" ),
+			    "Quarter", "Q" & QUARTER ( [Date] ) & " " & YEAR ( [Date] )
+			)
+			```

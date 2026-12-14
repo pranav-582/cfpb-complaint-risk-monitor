@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
+  "pageOrder": [
+    "executive_summary",
+    "trends_emerging_risks",
+    "root_cause",
+    "peer_benchmark",
+    "ai_themes"
+  ],
+  "activePageName": "ai_themes"
+}

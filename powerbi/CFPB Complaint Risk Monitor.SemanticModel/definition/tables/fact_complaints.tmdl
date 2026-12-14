@@ -1,0 +1,285 @@
+table fact_complaints
+	lineageTag: b3d01b3b-acac-5db2-8702-a272afe1b0b7
+
+	measure 'Complaints' = COUNTROWS ( fact_complaints )
+		formatString: #,0
+		displayFolder: Volume
+		lineageTag: 4a2beb39-2064-5a8a-879c-513460d39d62
+
+	measure 'Data End Date' = CALCULATE ( MAX ( dim_date[Date] ), REMOVEFILTERS ( dim_date ) )
+		formatString: d mmm yyyy
+		displayFolder: Volume
+		lineageTag: b698ed33-6cc3-54bc-bc09-1c2a6f8a8a27
+
+	measure 'Complaints L12M' = ```
+			VAR EndDate = [Data End Date]
+			RETURN
+			    CALCULATE ( [Complaints], DATESBETWEEN ( dim_date[Date], EOMONTH ( EndDate, -12 ) + 1, EndDate ) )
+			```
+		formatString: #,0
+		displayFolder: Volume
+		lineageTag: f2b9f6fb-3a3f-5b6e-be61-ed96138676fb
+
+	measure 'Complaints Prior 12M' = ```
+			VAR EndDate = [Data End Date]
+			RETURN
+			    CALCULATE ( [Complaints], DATESBETWEEN ( dim_date[Date], EOMONTH ( EndDate, -24 ) + 1, EOMONTH ( EndDate, -12 ) ) )
+			```
+		formatString: #,0
+		displayFolder: Volume
+		lineageTag: 1b74f8af-f5f9-5490-8b88-5c1d82f07b93
+
+	measure 'L12M YoY %' = DIVIDE ( [Complaints L12M] - [Complaints Prior 12M], [Complaints Prior 12M] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Volume
+		lineageTag: 3d0aec82-abcd-5bcc-95e7-a9267fda8c05
+
+	measure 'Share of Peer Complaints %' = DIVIDE ( [Complaints], CALCULATE ( [Complaints], REMOVEFILTERS ( dim_issuer ) ) )
+		formatString: 0.0%
+		displayFolder: Volume
+		lineageTag: 49d0c12c-9b75-58d6-a319-773ecb0fcbf4
+
+	measure 'Timely Response %' = DIVIDE ( SUM ( fact_complaints[is_timely] ), [Complaints] )
+		formatString: 0.00%
+		displayFolder: Response quality
+		lineageTag: 1cd14de2-a6e5-561f-9a92-79bc0d1e3479
+
+	measure 'Untimely Responses' = [Complaints] - SUM ( fact_complaints[is_timely] )
+		formatString: #,0
+		displayFolder: Response quality
+		lineageTag: 44601bb2-88a4-5e9d-9fe0-dce0ee2f674f
+
+	measure 'Relief Rate %' = DIVIDE ( SUM ( fact_complaints[is_relief] ), [Complaints] )
+		formatString: 0.0%
+		displayFolder: Response quality
+		lineageTag: 2766cce1-0980-58de-b855-b5057ac76476
+
+	measure 'Monetary Relief Rate %' = DIVIDE ( SUM ( fact_complaints[is_monetary_relief] ), [Complaints] )
+		formatString: 0.0%
+		displayFolder: Response quality
+		lineageTag: 944eed2f-b44d-523c-b33f-895638ccfa22
+
+	measure 'Peer Avg Relief Rate %' = CALCULATE ( [Relief Rate %], REMOVEFILTERS ( dim_issuer ) )
+		formatString: 0.0%
+		displayFolder: Response quality
+		lineageTag: 73719359-24cb-5610-8194-a2b7707f4584
+
+	measure 'Relief Gap vs Peers' = [Relief Rate %] - [Peer Avg Relief Rate %]
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Response quality
+		lineageTag: b7fadf26-0129-5a05-90bd-acff0287d1f4
+
+	measure 'Vulnerable Customer %' = ```
+			DIVIDE (
+			    CALCULATE (
+			        [Complaints],
+			        KEEPFILTERS (
+			            FILTER (
+			                ALL ( fact_complaints[is_older_american], fact_complaints[is_servicemember] ),
+			                fact_complaints[is_older_american] = 1 || fact_complaints[is_servicemember] = 1
+			            )
+			        )
+			    ),
+			    [Complaints]
+			)
+			```
+		formatString: 0.0%
+		displayFolder: Conduct risk
+		lineageTag: 8e8aefdc-d69d-5931-8bb3-cd6999f8234e
+
+	measure 'Complaints L6M' = ```
+			VAR EndDate = [Data End Date]
+			RETURN
+			    CALCULATE ( [Complaints], DATESBETWEEN ( dim_date[Date], EOMONTH ( EndDate, -6 ) + 1, EndDate ) )
+			```
+		formatString: #,0
+		displayFolder: Emerging risk
+		lineageTag: bea4167c-3bb3-5154-a2fd-d62211867a98
+
+	measure 'Complaints L6M Prior Year' = ```
+			VAR EndDate = [Data End Date]
+			RETURN
+			    CALCULATE ( [Complaints], DATESBETWEEN ( dim_date[Date], EOMONTH ( EndDate, -18 ) + 1, EOMONTH ( EndDate, -12 ) ) )
+			```
+		formatString: #,0
+		displayFolder: Emerging risk
+		lineageTag: 87e90360-ee10-5fe1-8b77-c172421c4c81
+
+	measure '6M Change' = [Complaints L6M] - [Complaints L6M Prior Year]
+		formatString: +#,0;-#,0;0
+		displayFolder: Emerging risk
+		lineageTag: 8abfc5ee-88f2-5f4d-8c84-8748d0e00a59
+
+	measure '6M Change %' = DIVIDE ( [6M Change], [Complaints L6M Prior Year] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Emerging risk
+		lineageTag: 5ce1fa6b-f531-592f-b80f-95df96169b6b
+
+	measure 'Pareto Cumulative %' = ```
+			VAR CurrentCount = [Complaints]
+			VAR AllIssues =
+			    ADDCOLUMNS ( ALLSELECTED ( dim_issue[risk_category] ), "@count", [Complaints] )
+			VAR RunningTotal =
+			    SUMX ( FILTER ( AllIssues, [@count] >= CurrentCount ), [@count] )
+			RETURN
+			    DIVIDE ( RunningTotal, SUMX ( AllIssues, [@count] ) )
+			```
+		formatString: 0%
+		displayFolder: Root cause
+		lineageTag: 93d7369e-7dea-56dc-a7f3-8a93ad41cfbc
+
+	measure 'Executive Narrative' = ```
+			VAR TopCategory =
+			    MAXX (
+			        TOPN ( 1, ADDCOLUMNS ( VALUES ( dim_issue[risk_category] ), "@chg", [6M Change] ), [@chg], DESC ),
+			        dim_issue[risk_category]
+			    )
+			VAR TopSubIssue =
+			    MAXX (
+			        TOPN (
+			            1,
+			            ADDCOLUMNS ( FILTER ( VALUES ( dim_issue[sub_issue] ), dim_issue[sub_issue] <> "(none)" ), "@chg", [6M Change] ),
+			            [@chg], DESC
+			        ),
+			        dim_issue[sub_issue]
+			    )
+			VAR NL = UNICHAR ( 10 )
+			RETURN
+			    "• " & FORMAT ( [Complaints L12M], "#,0" ) & " complaints in the last 12 months ("
+			        & FORMAT ( [L12M YoY %], "+0%;-0%" ) & " vs the prior 12 months)." & NL
+			    & "• Fastest-growing risk area (last 6 months vs a year earlier): " & TopCategory & "." & NL
+			    & "• Biggest single driver: " & TopSubIssue & "." & NL
+			    & "• " & FORMAT ( [Relief Rate %], "0%" ) & " of complaints closed with relief; "
+			        & FORMAT ( [Timely Response %], "0.0%" ) & " answered on time."
+			```
+		displayFolder: Narrative
+		lineageTag: fe8d6adf-b64b-59f3-a0a6-faa602a329c5
+
+	measure 'Data Through Label' = "Data through " & FORMAT ( [Data End Date], "d mmm yyyy" )
+		displayFolder: Narrative
+		lineageTag: 826da678-d1bf-56d4-8920-efce4bf685ef
+
+	column complaint_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		lineageTag: 29d93056-101a-59b2-bbfb-82fe390fa97f
+		sourceColumn: complaint_id
+
+	column date_received
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		lineageTag: cfef2819-e8eb-5cf6-9dee-cb6ea441fd79
+		sourceColumn: date_received
+
+	column date_sent
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		lineageTag: c42b2af9-c58f-5269-9ebf-6e4ed783ec07
+		sourceColumn: date_sent
+
+	column days_to_company
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		lineageTag: 2e5593af-abbe-5f75-8159-1e26e1f58be4
+		sourceColumn: days_to_company
+
+	column issuer
+		dataType: string
+		summarizeBy: none
+		isHidden
+		lineageTag: 22686760-5d0c-5e9f-af8b-09fd8a580f17
+		sourceColumn: issuer
+
+	column issue_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		isHidden
+		lineageTag: 8ba4b7e1-2ac2-5acb-beb6-80a7bb163ad0
+		sourceColumn: issue_key
+
+	column card_type
+		dataType: string
+		summarizeBy: none
+		lineageTag: 8ffcea72-4602-58e8-8ccb-665c8ccc5b05
+		sourceColumn: card_type
+
+	column state
+		dataType: string
+		summarizeBy: none
+		lineageTag: 16189f1a-4936-5ea6-b11d-7d3907422234
+		sourceColumn: state
+
+	column channel
+		dataType: string
+		summarizeBy: none
+		lineageTag: 6bfb126f-7883-5982-9de8-2d66aad7fe47
+		sourceColumn: channel
+
+	column company_response
+		dataType: string
+		summarizeBy: none
+		lineageTag: bdd8fe72-9347-55b1-9835-b67ef40e4fe0
+		sourceColumn: company_response
+
+	column is_timely
+		dataType: int64
+		formatString: 0
+		summarizeBy: sum
+		isHidden
+		lineageTag: 25d26cd0-bc36-56e7-9b1c-50e8c836d1b8
+		sourceColumn: is_timely
+
+	column is_relief
+		dataType: int64
+		formatString: 0
+		summarizeBy: sum
+		isHidden
+		lineageTag: 99351971-5400-54d6-960f-13ca9349170a
+		sourceColumn: is_relief
+
+	column is_monetary_relief
+		dataType: int64
+		formatString: 0
+		summarizeBy: sum
+		isHidden
+		lineageTag: de0b5c49-38d4-5717-872f-b576639194c2
+		sourceColumn: is_monetary_relief
+
+	column is_in_progress
+		dataType: int64
+		formatString: 0
+		summarizeBy: sum
+		isHidden
+		lineageTag: 2d9364ec-a87e-5669-b229-3d44a1692816
+		sourceColumn: is_in_progress
+
+	column is_older_american
+		dataType: int64
+		formatString: 0
+		summarizeBy: sum
+		isHidden
+		lineageTag: bd348984-c685-5cbc-a687-cb9a0fe46783
+		sourceColumn: is_older_american
+
+	column is_servicemember
+		dataType: int64
+		formatString: 0
+		summarizeBy: sum
+		isHidden
+		lineageTag: fb47577d-193d-53ee-99a9-e022c8c5c41a
+		sourceColumn: is_servicemember
+
+	partition fact_complaints = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_complaints.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"complaint_id", Int64.Type}, {"date_received", type date}, {"date_sent", type date}, {"days_to_company", Int64.Type}, {"issuer", type text}, {"issue_key", Int64.Type}, {"card_type", type text}, {"state", type text}, {"channel", type text}, {"company_response", type text}, {"is_timely", Int64.Type}, {"is_relief", Int64.Type}, {"is_monetary_relief", Int64.Type}, {"is_in_progress", Int64.Type}, {"is_older_american", Int64.Type}, {"is_servicemember", Int64.Type}})
+				in
+				    Typed

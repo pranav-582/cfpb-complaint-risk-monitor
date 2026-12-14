@@ -1,0 +1,63 @@
+{
+  "name": "Risk Monitor",
+  "dataColors": [
+    "#1F3A5F",
+    "#2E86C1",
+    "#F39C12",
+    "#C0392B",
+    "#27AE60",
+    "#8E44AD",
+    "#16A085",
+    "#7F8C8D",
+    "#D35400",
+    "#5D6D7E"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#252423",
+  "tableAccent": "#1F3A5F",
+  "good": "#27AE60",
+  "bad": "#C0392B",
+  "neutral": "#F39C12",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#E1E4E8"
+              }
+            },
+            "radius": 6
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F3F5F8"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

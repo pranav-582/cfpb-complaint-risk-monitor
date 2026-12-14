@@ -1,0 +1,8 @@
+.venv/
+data/raw/
+data/*.db
+data/model/
+__pycache__/
+# Power BI Desktop local files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

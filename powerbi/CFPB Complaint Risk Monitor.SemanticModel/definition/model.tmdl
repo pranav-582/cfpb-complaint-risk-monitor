@@ -1,0 +1,19 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder","fact_complaints","dim_issuer","dim_issue","ai_themes"]
+
+ref table fact_complaints
+ref table dim_issuer
+ref table dim_issue
+ref table dim_date
+ref table ai_themes
+
+ref cultureInfo en-US

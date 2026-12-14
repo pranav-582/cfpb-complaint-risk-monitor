@@ -1,0 +1,100 @@
+table ai_themes
+	lineageTag: 4318a6f8-f0a3-5352-9871-60ce891f854b
+
+	measure 'AI Tagged Complaints' = COUNTROWS ( ai_themes )
+		formatString: #,0
+		displayFolder: AI themes
+		lineageTag: 65f565ac-3e74-56f7-b024-143adfbc08fe
+
+	measure 'AI Themes Found' = DISTINCTCOUNT ( ai_themes[theme_code] )
+		formatString: 0
+		displayFolder: AI themes
+		lineageTag: 3b1207eb-10b4-54d3-a2a5-08071d967671
+
+	measure 'AI Theme Share %' = ```
+			DIVIDE (
+			    [AI Tagged Complaints],
+			    CALCULATE ( [AI Tagged Complaints], REMOVEFILTERS ( ai_themes[theme_code], ai_themes[theme_short], ai_themes[theme] ) )
+			)
+			```
+		formatString: 0.0%
+		displayFolder: AI themes
+		lineageTag: 4ebcb8d2-e014-5abd-a0fd-386a433659f9
+
+	measure 'AI High Confidence %' = DIVIDE ( CALCULATE ( [AI Tagged Complaints], ai_themes[confidence] = "high" ), [AI Tagged Complaints] )
+		formatString: 0%
+		displayFolder: AI themes
+		lineageTag: 59194188-0821-58a1-9738-4a0f2841f52d
+
+	column complaint_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		lineageTag: 1d3e5d08-fe99-5fda-85d9-75ae51ed491c
+		sourceColumn: complaint_id
+
+	column issuer
+		dataType: string
+		summarizeBy: none
+		isHidden
+		lineageTag: ebb0eb04-35e2-52d2-b439-12d3cdbab455
+		sourceColumn: issuer
+
+	column risk_category
+		dataType: string
+		summarizeBy: none
+		lineageTag: 3b530088-3d0c-515d-b3af-8a1f7f947f95
+		sourceColumn: risk_category
+
+	column issue
+		dataType: string
+		summarizeBy: none
+		lineageTag: 04cdeb1a-2259-544b-9112-3a3cbed07f82
+		sourceColumn: issue
+
+	column sub_issue
+		dataType: string
+		summarizeBy: none
+		lineageTag: fef83351-5dbb-5810-9d6b-70a51029f39f
+		sourceColumn: sub_issue
+
+	column theme_code
+		dataType: string
+		summarizeBy: none
+		lineageTag: 08ba838f-15f5-57ed-9100-24bb0f74a373
+		sourceColumn: theme_code
+
+	column theme_short
+		dataType: string
+		summarizeBy: none
+		sortByColumn: theme_code
+		lineageTag: 86b5ac35-0092-592e-adb2-4d5dbed3538e
+		sourceColumn: theme_short
+
+	column theme
+		dataType: string
+		summarizeBy: none
+		lineageTag: 4cb4464d-1249-5139-a937-58c8f1078648
+		sourceColumn: theme
+
+	column confidence
+		dataType: string
+		summarizeBy: none
+		lineageTag: 774c23e4-77db-52d9-995a-fa7f566bad9f
+		sourceColumn: confidence
+
+	column excerpt
+		dataType: string
+		summarizeBy: none
+		lineageTag: 0bd961f4-5cde-559e-a49b-739b2e97daa9
+		sourceColumn: excerpt
+
+	partition ai_themes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "ai_themes.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"complaint_id", Int64.Type}, {"issuer", type text}, {"risk_category", type text}, {"issue", type text}, {"sub_issue", type text}, {"theme_code", type text}, {"theme_short", type text}, {"theme", type text}, {"confidence", type text}, {"excerpt", type text}})
+				in
+				    Typed

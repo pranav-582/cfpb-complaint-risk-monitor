@@ -1,0 +1,15 @@
+relationship 0c3138cf-e22d-51fa-ad21-0686cabcd2a8
+	fromColumn: fact_complaints.date_received
+	toColumn: dim_date.Date
+
+relationship d9dfa314-c300-5a34-856f-c134c8d46272
+	fromColumn: fact_complaints.issuer
+	toColumn: dim_issuer.issuer
+
+relationship d90901c7-d0e0-5c57-b11a-87c093c31b84
+	fromColumn: fact_complaints.issue_key
+	toColumn: dim_issue.issue_key
+
+relationship 8192e4a5-3acb-5a71-8e5e-8d99778c4402
+	fromColumn: ai_themes.issuer
+	toColumn: dim_issuer.issuer

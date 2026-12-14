@@ -1,0 +1,38 @@
+table dim_issue
+	lineageTag: 6b128580-910a-58d6-b8c8-100c8b9fc3fa
+
+	column issue_key
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		isHidden
+		lineageTag: bda2bf19-50d9-5dd5-98c7-3b652d70cc5f
+		sourceColumn: issue_key
+
+	column risk_category
+		dataType: string
+		summarizeBy: none
+		lineageTag: 541dc0b2-e97a-5cca-b77f-0d6fc4979eba
+		sourceColumn: risk_category
+
+	column issue
+		dataType: string
+		summarizeBy: none
+		lineageTag: a7a83459-48b7-57d6-80b1-0aefe634c923
+		sourceColumn: issue
+
+	column sub_issue
+		dataType: string
+		summarizeBy: none
+		lineageTag: 23098244-9059-5e29-8c67-870658c1496d
+		sourceColumn: sub_issue
+
+	partition dim_issue = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_issue.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"issue_key", Int64.Type}, {"risk_category", type text}, {"issue", type text}, {"sub_issue", type text}})
+				in
+				    Typed

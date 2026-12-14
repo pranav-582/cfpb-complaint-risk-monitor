@@ -1,0 +1,4 @@
+expression DataFolder = "C:\Users\victus\Projects\CFPB dashboard\data\model\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: c7ee6016-aa08-5add-8a40-c25a6d5d76e8
+
+	annotation PBI_ResultType = Text

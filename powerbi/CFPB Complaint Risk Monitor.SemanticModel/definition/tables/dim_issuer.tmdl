@@ -1,0 +1,30 @@
+table dim_issuer
+	lineageTag: f08b32ac-a19a-58c5-a888-8068954a85c3
+
+	column issuer
+		dataType: string
+		summarizeBy: none
+		lineageTag: ea00b004-3b2a-5cbe-aca1-7aac6811d233
+		sourceColumn: issuer
+
+	column issuer_type
+		dataType: string
+		summarizeBy: none
+		lineageTag: 37f3528e-b30e-5217-9148-f1fb1a913375
+		sourceColumn: issuer_type
+
+	column cfpb_companies
+		dataType: string
+		summarizeBy: none
+		lineageTag: 5308622f-5114-51b2-8f3f-1c0c7f8d7137
+		sourceColumn: cfpb_companies
+
+	partition dim_issuer = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_issuer.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"issuer", type text}, {"issuer_type", type text}, {"cfpb_companies", type text}})
+				in
+				    Typed
